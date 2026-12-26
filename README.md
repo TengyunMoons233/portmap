@@ -1,5 +1,7 @@
 # 全球基本港地图 · Global Basic Port Map
 
+![portmap 海报](assets/poster.svg)
+
 **在线地址 / Live:** https://kenoyuan.github.io/portmap
 
 深圳市惠海国际货运代理有限公司出品的全球港口可视化工具，以冷链冻柜（冷藏/冷冻集装箱）业务视角整理全球基本港。
@@ -13,6 +15,8 @@ A global port visualisation tool by Shenzhen Huihai International Freight Forwar
 - 📅 数据更新至 **2026-12-19** / Data as of 2026-12-19
 
 ## 功能 / Features
+
+![功能示意：航线、港口与冷链](assets/features.svg)
 
 - **路线中转条与咽喉风险** — 主要航线的中转节点与关键咽喉要道（马六甲、苏伊士、巴拿马等）风险提示
   Route transit strips with chokepoint risk indicators (Malacca, Suez, Panama, etc.)
